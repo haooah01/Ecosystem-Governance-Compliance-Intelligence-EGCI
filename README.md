@@ -1,5 +1,59 @@
-# PhuongThucViPham-CachThucHoatDongCotLoi-ToChucToiPhamMangDanhSharkTank
-Kết luận sơ bộ: Điểm chung nổi bật trong các hành vi bị cáo buộc không nằm ở một thủ đoạn đơn lẻ, mà ở việc lợi dụng cấu trúc doanh nghiệp, quản trị tài chính, hệ thống kế toán và luồng tiền để tạo ra khoảng cách giữa:
+# Corporate Fraud Mechanisms & Compliance Architecture
+### Structural Decomposition of Financial Misconduct & Reverse-Engineered Control Gates (`THH-ULCC`)
+
+[![Status](https://img.shields.io/badge/Status-Active_Research-blue.svg)]()
+[![Domain](https://img.shields.io/badge/Domain-Corporate_Governance_%26_Forensics-slate.svg)]()
+[![Framework](https://img.shields.io/badge/Architecture-TTH_Blueprinted_%7C_THH--ULCC-black.svg)]()
+
+---
+
+## Executive Summary
+
+This repository provides a **First-Principles structural decomposition** of complex corporate misconduct, capital misallocation, and financial ecosystem failures. Rather than treating major economic scandals as isolated incidents, this research models them as deterministic system architectures—mapping how institutional trust, regulatory loopholes, and multi-entity networks are engineered to bypass conventional oversight.
+
+By reverse-engineering the operational mechanics of high-profile financial cases, this project translates forensic findings into **executable internal control gates (`THH-ULCC` — Universal Legal & Compliance Control)** designed to immunize legitimate enterprise ecosystems against systemic fraud, liquidity traps, and governance collapse.
+
+> **Disclaimer & Scope:** *All case studies, entity mappings, and structural models documented herein are compiled strictly for academic research, risk management, and corporate governance engineering. Analyses distinguish rigorously between adjudicated legal facts, investigative findings, and systemic risk hypotheses.*
+
+---
+
+## Core Objectives
+
+1. **Systemic Deconstruction:** Map the end-to-end lifecycle of corporate fraud—from capital mobilization and shell-entity layering to liquidity extraction and narrative shielding.
+2. **Vulnerability Identification:** Isolate recurring failure points in corporate governance, external auditing, and investor due diligence.
+3. **Control Gate Synthesis:** Convert forensic post-mortems into standardized, automated compliance checkpoints (`THH-ULCC` Matrix) for enterprise architectures.
+
+---
+
+## Repository Structure & Table of Contents
+
+* **[01. Analytical Methodology & First-Principles Framework](./docs/01-methodology.md)**
+  * *1.1. Fact vs. Hypothesis Segregation Protocol*
+  * *1.2. Ecosystem Topology & Multi-Entity Mapping*
+  * *1.3. Capital Flow & Liquidity Asymmetric Analysis*
+* **[02. Core Mechanics of Corporate Misconduct](./docs/02-fraud-mechanisms.md)**
+  * *2.1. Reputation Laundering & Media Leverage Mechanisms*
+  * *2.2. Cross-Subsidization & Shell-Network Capital Routing*
+  * *2.3. Valuation Inflation & Off-Balance-Sheet Liabilities*
+  * *2.4. Regulatory Arbitrage & Governance Bypassing*
+* **[03. Structural Case Studies (Empirical Decomposition)](./docs/03-case-studies.md)**
+  * *3.1. Case Architecture A: Media-Backed Venture & Ecosystem Leverage*
+  * *3.2. Case Architecture B: Multi-Tier Fundraising & Unsecured Debt Instruments*
+  * *3.3. Comparative Matrix of Failure Modes*
+* **[04. Reverse-Engineered Compliance System (`THH-ULCC`)](./docs/04-compliance-architecture.md)**
+  * *4.1. Pre-Transaction Due Diligence Gates (Gate 01 – Gate 03)*
+  * *4.2. Real-Time Treasury & Related-Party Monitoring (Gate 04 – Gate 06)*
+  * *4.3. Governance Escalation & Whistleblower Isolation Protocols*
+* **[05. Implementation Templates & Audit Checklists](./templates/)**
+  * *5.1. Enterprise Risk Assessment Matrix (`.csv` / `.xlsx`)*
+  * *5.2. Counterparty Verification Checklist (`.md`)*
+
+---
+
+## Author & Attribution
+
+**Trần Thế Hảo** (`TTH BLUEPRINTED`)  
+*Systems Architect & Enterprise Risk Researcher*Kết luận sơ bộ: Điểm chung nổi bật trong các hành vi bị cáo buộc không nằm ở một thủ đoạn đơn lẻ, mà ở việc lợi dụng cấu trúc doanh nghiệp, quản trị tài chính, hệ thống kế toán và luồng tiền để tạo ra khoảng cách giữa:
 - Hoạt động kinh tế thực tế.
 - Thông tin được công bố hoặc cam kết với bên ngoài.
 - Số liệu được ghi nhận trong hệ thống kế toán, thuế.
